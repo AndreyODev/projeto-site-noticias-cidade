@@ -1,18 +1,15 @@
 # Projeto Site de Notícias da Cidade
 
-Site estático multipágina de um portal de notícias fictício ("Site de notícias da cidade"), feito com HTML e CSS como exercício de layout e navegação entre páginas.
+Site estático multipágina de um portal de notícias ("Site de notícias da cidade", título usado nas páginas), feito com HTML e CSS. Parte das páginas ainda está em estágio inicial (ver tabela abaixo).
 
 ## Páginas
 
 | Arquivo | Conteúdo |
 |---|---|
 | `index.html` | Página inicial: destaque, notícias recentes, mundo, entrevistas e lista de colunistas |
-| `brasil.html` | Seção Brasil |
-| `internacional.html` | Seção Internacional |
-| `economia.html` | Seção Economia |
-| `ciencia.html` | Seção Ciência |
-| `saude.html` | Seção Saúde |
-| `fotos.html` | Galeria de fotos |
+| `brasil.html` | Seção Brasil, com o layout de notícias da página inicial (destaque, mundo, entrevistas) |
+| `fotos.html` | Página no mesmo layout de notícias (blocos "Destaque" e "Mundo", com 6 imagens); não tem estrutura de galeria de fotos |
+| `internacional.html`, `economia.html`, `ciencia.html`, `saude.html` | Incompletas: têm apenas o cabeçalho com logo e o menu de navegação, sem conteúdo |
 | `nova-legislação.html` | Página de uma notícia |
 
 O menu da página inicial leva às seções (Brasil, Ciência, Economia, Fotos, Internacional, Saúde). Alguns links, como os da lista de colunistas, estão vazios.
